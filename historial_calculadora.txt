@@ -1,0 +1,9 @@
+34.0 ^ 3.0 = 39304.0
+3745473.0 - 62752.0 = 3682721.0
+√4.0 = 2.0
+√35.0 = 5.916079783099616
+√100.0 = 10.0
+❌ Opción no válida. Intenta de nuevo.
+❌ Opción no válida. Intenta de nuevo.
+❌ Opción no válida. Intenta de nuevo.
+❌ Opción no válida. Intenta de nuevo.
